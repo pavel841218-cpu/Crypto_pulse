@@ -58,7 +58,7 @@ MAX_UNIVERSE_SYMBOLS = int(os.environ.get("MAX_UNIVERSE_SYMBOLS", "250"))
 MAX_SCAN_CANDIDATES = int(os.environ.get("MAX_SCAN_CANDIDATES", "250"))
 MIN_24H_VOLUME_USDT = float(os.environ.get("MIN_24H_VOLUME_USDT", "80000"))
 MIN_PRICE_USDT = float(os.environ.get("MIN_PRICE_USDT", "0.0001"))
-MAX_PRICE_USDT = float(os.environ.get("MAX_PRICE_USDT", "10.0"))
+MAX_PRICE_USDT = float(os.environ.get("MAX_PRICE_USDT", "1.0"))
 MIN_LISTING_AGE_DAYS = float(os.environ.get("MIN_LISTING_AGE_DAYS", "14"))
 
 # --- Таймфреймы для детекции пампа: 15м ("impulse") и 1ч ("grind") ---
